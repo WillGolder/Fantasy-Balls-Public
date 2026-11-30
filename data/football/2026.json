@@ -2,7 +2,7 @@
   "sport": "football",
   "league_id": 225969362,
   "year": 2026,
-  "pulled_at": "2026-11-24T20:56:01.976286Z",
+  "pulled_at": "2026-11-30T23:49:28.558825Z",
   "settings": {
     "name": "Fantasy Balls",
     "scoring_type": "H2H_POINTS",
@@ -57,7 +57,7 @@
       "points_against": 1614.14,
       "standing": 6,
       "final_standing": 0,
-      "playoff_pct": 61.75000000000001,
+      "playoff_pct": 51.849999999999994,
       "streak_type": "WIN",
       "streak_length": 2,
       "logo_url": "https://g.espncdn.com/lm-static/logo-packs/ffl/CreepShow-ToddDetwiler/CreepShow-19.svg",
@@ -66,7 +66,7 @@
     },
     {
       "team_id": 3,
-      "team_name": "8-2",
+      "team_name": "8-3",
       "team_abbrev": "🍒",
       "owners": [
         {
@@ -83,7 +83,7 @@
       "points_against": 1360.58,
       "standing": 3,
       "final_standing": 0,
-      "playoff_pct": 99.925,
+      "playoff_pct": 99.825,
       "streak_type": "LOSS",
       "streak_length": 1,
       "logo_url": "https://g.espncdn.com/lm-static/logo-packs/core/CatsAndDogs/cats_dogs-2.svg",
@@ -109,7 +109,7 @@
       "points_against": 1464.14,
       "standing": 5,
       "final_standing": 0,
-      "playoff_pct": 88.0,
+      "playoff_pct": 90.275,
       "streak_type": "LOSS",
       "streak_length": 1,
       "logo_url": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/22e41a70-92bb-11f1-9b94-67d561221a90",
@@ -135,7 +135,7 @@
       "points_against": 1311.66,
       "standing": 4,
       "final_standing": 0,
-      "playoff_pct": 98.05,
+      "playoff_pct": 97.82499999999999,
       "streak_type": "LOSS",
       "streak_length": 1,
       "logo_url": "https://g.espncdn.com/lm-static/logo-packs/ffl/AtTheStadium-RobbHarskamp/At_The_Stadium_06.svg",
@@ -161,7 +161,7 @@
       "points_against": 1556.26,
       "standing": 2,
       "final_standing": 0,
-      "playoff_pct": 99.875,
+      "playoff_pct": 99.85000000000001,
       "streak_type": "LOSS",
       "streak_length": 1,
       "logo_url": "https://g.espncdn.com/lm-static/ffl/images/default_logos/14.svg",
@@ -213,7 +213,7 @@
       "points_against": 1563.08,
       "standing": 8,
       "final_standing": 0,
-      "playoff_pct": 2.7,
+      "playoff_pct": 1.675,
       "streak_type": "WIN",
       "streak_length": 1,
       "logo_url": "https://g.espncdn.com/lm-static/logo-packs/core/DIS_Avengers_EndGame/DIS_Avengers_EndGame_Thanos.svg",
@@ -239,7 +239,7 @@
       "points_against": 1585.42,
       "standing": 7,
       "final_standing": 0,
-      "playoff_pct": 46.975,
+      "playoff_pct": 55.974999999999994,
       "streak_type": "WIN",
       "streak_length": 1,
       "logo_url": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/e878fca0-8aa7-11f0-9d0e-d3c969c03a65",
@@ -320,7 +320,7 @@
       "home_team_name": "Canned Heat",
       "home_score": 119.16,
       "away_team_id": 3,
-      "away_team_name": "8-2",
+      "away_team_name": "8-3",
       "away_score": 96.84,
       "winner": null,
       "is_playoff": false,
@@ -372,7 +372,7 @@
       "home_team_name": "Unabomber",
       "home_score": 122.56,
       "away_team_id": 3,
-      "away_team_name": "8-2",
+      "away_team_name": "8-3",
       "away_score": 123.08,
       "winner": null,
       "is_playoff": false,
@@ -450,7 +450,7 @@
       "home_team_name": "Brown Flowers in my Fannin",
       "home_score": 118.54,
       "away_team_id": 3,
-      "away_team_name": "8-2",
+      "away_team_name": "8-3",
       "away_score": 158.36,
       "winner": null,
       "is_playoff": false,
@@ -528,7 +528,7 @@
       "home_team_name": "Brown Flowers in my Fannin",
       "home_score": 138.88,
       "away_team_id": 3,
-      "away_team_name": "8-2",
+      "away_team_name": "8-3",
       "away_score": 166.4,
       "winner": null,
       "is_playoff": false,
@@ -577,7 +577,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 3,
-      "home_team_name": "8-2",
+      "home_team_name": "8-3",
       "home_score": 143.52,
       "away_team_id": 7,
       "away_team_name": "and Butthead",
@@ -642,7 +642,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 3,
-      "home_team_name": "8-2",
+      "home_team_name": "8-3",
       "home_score": 115.36,
       "away_team_id": 7,
       "away_team_name": "and Butthead",
@@ -668,7 +668,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 3,
-      "home_team_name": "8-2",
+      "home_team_name": "8-3",
       "home_score": 106.1,
       "away_team_id": 1,
       "away_team_name": "Women",
@@ -749,7 +749,7 @@
       "home_team_name": "Barkleys Thunder Thighs",
       "home_score": 156.16,
       "away_team_id": 3,
-      "away_team_name": "8-2",
+      "away_team_name": "8-3",
       "away_score": 196.64,
       "winner": null,
       "is_playoff": false,
@@ -850,7 +850,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 3,
-      "home_team_name": "8-2",
+      "home_team_name": "8-3",
       "home_score": 138.86,
       "away_team_id": 10,
       "away_team_name": "Saratoga Settlers",
@@ -889,7 +889,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 3,
-      "home_team_name": "8-2",
+      "home_team_name": "8-3",
       "home_score": 159.4,
       "away_team_id": 8,
       "away_team_name": "Egbukakke",
@@ -928,7 +928,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 3,
-      "home_team_name": "8-2",
+      "home_team_name": "8-3",
       "home_score": 115.78,
       "away_team_id": 1,
       "away_team_name": "Women",
@@ -994,10 +994,10 @@
       "scoring_period": null,
       "home_team_id": 1,
       "home_team_name": "Women",
-      "home_score": 0.0,
+      "home_score": 126.3,
       "away_team_id": 9,
       "away_team_name": "Brown Flowers in my Fannin",
-      "away_score": 0.0,
+      "away_score": 159.38,
       "winner": null,
       "is_playoff": false,
       "is_consolation": false
@@ -1007,10 +1007,10 @@
       "scoring_period": null,
       "home_team_id": 8,
       "home_team_name": "Egbukakke",
-      "home_score": 0.0,
+      "home_score": 140.58,
       "away_team_id": 10,
       "away_team_name": "Saratoga Settlers",
-      "away_score": 0.0,
+      "away_score": 169.8,
       "winner": null,
       "is_playoff": false,
       "is_consolation": false
@@ -1019,11 +1019,11 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 3,
-      "home_team_name": "8-2",
-      "home_score": 0.0,
+      "home_team_name": "8-3",
+      "home_score": 143.12,
       "away_team_id": 2,
       "away_team_name": "Nabers Touched My Penix",
-      "away_score": 0.0,
+      "away_score": 121.26,
       "winner": null,
       "is_playoff": false,
       "is_consolation": false
@@ -1033,10 +1033,10 @@
       "scoring_period": null,
       "home_team_id": 6,
       "home_team_name": "Barkleys Thunder Thighs",
-      "home_score": 0.0,
+      "home_score": 131.86,
       "away_team_id": 4,
       "away_team_name": "Unabomber",
-      "away_score": 0.0,
+      "away_score": 154.52,
       "winner": null,
       "is_playoff": false,
       "is_consolation": false
@@ -1046,10 +1046,10 @@
       "scoring_period": null,
       "home_team_id": 5,
       "home_team_name": "Canned Heat",
-      "home_score": 0.0,
+      "home_score": 130.06,
       "away_team_id": 7,
       "away_team_name": "and Butthead",
-      "away_score": 0.0,
+      "away_score": 130.26,
       "winner": null,
       "is_playoff": false,
       "is_consolation": false
@@ -1072,7 +1072,7 @@
       "player_name": "Bijan Robinson",
       "player_id": 4430807,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 1,
@@ -1225,7 +1225,7 @@
       "player_name": "George Pickens",
       "player_id": 4426354,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 2,
@@ -1252,7 +1252,7 @@
       "player_name": "Travis Etienne Jr.",
       "player_id": 4239996,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 3,
@@ -1405,7 +1405,7 @@
       "player_name": "Tee Higgins",
       "player_id": 4239993,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 4,
@@ -1432,7 +1432,7 @@
       "player_name": "Joe Burrow",
       "player_id": 3915511,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 5,
@@ -1585,7 +1585,7 @@
       "player_name": "Tyler Warren",
       "player_id": 4431459,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 6,
@@ -1612,7 +1612,7 @@
       "player_name": "DK Metcalf",
       "player_id": 4047650,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 7,
@@ -1765,7 +1765,7 @@
       "player_name": "Quentin Johnston",
       "player_id": 4429025,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 8,
@@ -1792,7 +1792,7 @@
       "player_name": "Brandon Aubrey",
       "player_id": 3953687,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 9,
@@ -1945,7 +1945,7 @@
       "player_name": "Texans D/ST",
       "player_id": -16034,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 10,
@@ -1972,7 +1972,7 @@
       "player_name": "Jacory Croskey-Merritt",
       "player_id": 4575131,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 11,
@@ -2125,7 +2125,7 @@
       "player_name": "Stefon Diggs",
       "player_id": 2976212,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 12,
@@ -2152,7 +2152,7 @@
       "player_name": "Kenny Gainwell",
       "player_id": 4371733,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 13,
@@ -2305,7 +2305,7 @@
       "player_name": "Deebo Samuel Sr.",
       "player_id": 3126486,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 14,
@@ -2332,7 +2332,7 @@
       "player_name": "Kyler Murray",
       "player_id": 3917315,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 15,
@@ -2485,7 +2485,7 @@
       "player_name": "Terrance Ferguson",
       "player_id": 4570037,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 16,
@@ -2512,7 +2512,7 @@
       "player_name": "Kenyon Sadiq",
       "player_id": 5083315,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 17,
@@ -2665,7 +2665,7 @@
       "player_name": "Cameron Johnston",
       "player_id": 3051397,
       "team_id": 3,
-      "team_name": "8-2"
+      "team_name": "8-3"
     },
     {
       "round": 18,
