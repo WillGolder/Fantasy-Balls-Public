@@ -1,0 +1,24 @@
+{
+  "current": {
+    "id": "vote-2026-example",
+    "title": "Example open vote",
+    "opened": "2026-12-03",
+    "deadline": "2026-12-10",
+    "proposal": "Replace this with the real motion. Edit web/content/votes.json — set current to the open vote or null if none.",
+    "options": ["Yes", "No"],
+    "how": "Vote in the group chat. Results get posted here when the commissioner closes it.",
+    "status": "open"
+  },
+  "history": [
+    {
+      "id": "vote-keepers-clarify",
+      "title": "Keeper cost / consecutive-year penalty clarification",
+      "closed": "2025-08-15",
+      "proposal": "Confirm consecutive-year keeper round penalty and FA keeper ladder as written in the constitution.",
+      "options": ["Yes", "No"],
+      "result": "Passed",
+      "tally": "Yes majority",
+      "notes": "Example past vote — replace with real records."
+    }
+  ]
+}

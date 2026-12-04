@@ -631,3 +631,248 @@ export function getGotwCandidates(
     },
   };
 }
+
+export type PlayoffTeamStatus = {
+  ownerName: string;
+  teamName: string;
+  teamId: number;
+  wins: number;
+  losses: number;
+  ties: number;
+  pf: number;
+  rank: number;
+  remaining: number;
+  maxWins: number;
+  minWins: number;
+  status: "clinched" | "bubble" | "eliminated";
+  gamesBack: number;
+  magicNumber: number | null;
+};
+
+export type PlayoffKeyGame = {
+  week: number | null;
+  ownerA: string;
+  ownerB: string;
+  teamA: string;
+  teamB: string;
+  statusA: string;
+  statusB: string;
+  note: string;
+};
+
+export type PlayoffRace = {
+  sport: string;
+  year: number;
+  playoffSpots: number;
+  regSeasonWeeks: number;
+  teams: PlayoffTeamStatus[];
+  clinched: PlayoffTeamStatus[];
+  bubble: PlayoffTeamStatus[];
+  eliminated: PlayoffTeamStatus[];
+  keyGames: PlayoffKeyGame[];
+  remainingByOwner: Record<string, { owner: string; team: string; week: number | null }[]>;
+  note: string;
+};
+
+/** Wins-only clinch / elim / magic numbers using remaining 0–0 schedule games. */
+export function getPlayoffRace(
+  sport: "football" | "baseball",
+  year: number
+): PlayoffRace | null {
+  const season = getSeasonData(sport, year);
+  if (!season || !season.teams?.length) return null;
+
+  const playoffSpots =
+    season.settings?.playoff_team_count || (sport === "football" ? 6 : 6);
+  const regSeasonWeeks = season.settings?.reg_season_count || (sport === "football" ? 14 : 21);
+
+  const ownerOf = new Map(season.teams.map((t) => [t.team_id, ownerDisplayName(t)]));
+  const teamOf = new Map(season.teams.map((t) => [t.team_id, t.team_name]));
+
+  // Remaining = unscored non-playoff matchups
+  const remainingCount = new Map<number, number>();
+  const remainingList: {
+    week: number | null;
+    homeId: number;
+    awayId: number;
+  }[] = [];
+  for (const t of season.teams) remainingCount.set(t.team_id, 0);
+
+  for (const m of season.matchups) {
+    if (m.home_team_id == null || m.away_team_id == null) continue;
+    if ((m as { is_playoff?: boolean }).is_playoff) continue;
+    if ((m as { is_consolation?: boolean }).is_consolation) continue;
+    const hs = m.home_score ?? 0;
+    const as = m.away_score ?? 0;
+    const pending =
+      (hs === 0 && as === 0) ||
+      String(m.winner || "").toUpperCase() === "UNDECIDED" ||
+      String(m.winner || "").toUpperCase() === "PENDING";
+    // Only count true pending if both zero (archive convention)
+    if (!(hs === 0 && as === 0)) continue;
+    remainingCount.set(m.home_team_id, (remainingCount.get(m.home_team_id) || 0) + 1);
+    remainingCount.set(m.away_team_id, (remainingCount.get(m.away_team_id) || 0) + 1);
+    remainingList.push({
+      week: m.matchup_period ?? m.scoring_period ?? null,
+      homeId: m.home_team_id,
+      awayId: m.away_team_id,
+    });
+  }
+
+  // Fallback remaining estimate when schedule isn't fully archived
+  const scoredWeeksGuess = (() => {
+    const games = season.teams.map(
+      (t) => (t.wins || 0) + (t.losses || 0) + (t.ties || 0)
+    );
+    return games.length ? Math.max(...games) : 0;
+  })();
+
+  const rows: Omit<PlayoffTeamStatus, "status" | "gamesBack" | "magicNumber" | "rank">[] =
+    season.teams.map((t) => {
+      const wins = t.wins || 0;
+      const losses = t.losses || 0;
+      const ties = t.ties || 0;
+      let rem = remainingCount.get(t.team_id) || 0;
+      if (rem === 0 && remainingList.length === 0) {
+        // No future games in file — estimate from reg season length
+        const played = wins + losses + ties;
+        rem = Math.max(0, regSeasonWeeks - played);
+      }
+      return {
+        ownerName: ownerDisplayName(t),
+        teamName: t.team_name,
+        teamId: t.team_id,
+        wins,
+        losses,
+        ties,
+        pf: teamPointsFor(season, t),
+        remaining: rem,
+        maxWins: wins + rem,
+        minWins: wins,
+      };
+    });
+
+  rows.sort((a, b) => {
+    if (b.wins !== a.wins) return b.wins - a.wins;
+    if (b.pf !== a.pf) return b.pf - a.pf;
+    return a.ownerName.localeCompare(b.ownerName);
+  });
+
+  const withRank = rows.map((r, i) => ({ ...r, rank: i + 1 }));
+
+  // Clinch: at least (n - spots) teams cannot catch minWins
+  // Elim: at least spots teams finish strictly ahead even in best case
+  const statuses: PlayoffTeamStatus[] = withRank.map((t) => {
+    let cannotCatch = 0; // teams U with maxWins(U) < minWins(T)
+    let finishAhead = 0; // teams U with maxWins(T) < minWins(U)
+    for (const u of withRank) {
+      if (u.teamId === t.teamId) continue;
+      if (u.maxWins < t.minWins) cannotCatch += 1;
+      if (t.maxWins < u.minWins) finishAhead += 1;
+    }
+    const n = withRank.length;
+    let status: PlayoffTeamStatus["status"] = "bubble";
+    if (cannotCatch >= n - playoffSpots) status = "clinched";
+    else if (finishAhead >= playoffSpots) status = "eliminated";
+
+    const lastSpot = withRank[Math.min(playoffSpots, withRank.length) - 1];
+    const gamesBack = Math.max(0, (lastSpot?.wins || 0) - t.wins);
+
+    // Magic number to clinch: wins needed so minWins after those wins beats maxWins of (spots+1)th threat
+    // Simplified: vs the current first team out (rank spots+1) and anyone with higher maxWins
+    let magicNumber: number | null = null;
+    if (status === "bubble" || status === "clinched") {
+      const threats = withRank.filter((u) => u.teamId !== t.teamId && u.maxWins >= t.minWins);
+      // First team outside current cut by rank
+      const gate = withRank[playoffSpots]; // index spots = rank spots+1
+      if (gate) {
+        // Need wins such that wins+k > gate.maxWins  => k >= gate.maxWins - wins + 1
+        const need = gate.maxWins - t.wins + 1;
+        magicNumber = Math.max(0, Math.min(t.remaining, need));
+        if (status === "clinched") magicNumber = 0;
+      } else {
+        magicNumber = 0;
+      }
+      if (status === "eliminated") magicNumber = null;
+    }
+
+    return {
+      ...t,
+      status,
+      gamesBack,
+      magicNumber,
+    };
+  });
+
+  const clinched = statuses.filter((t) => t.status === "clinched");
+  const bubble = statuses.filter((t) => t.status === "bubble");
+  const eliminated = statuses.filter((t) => t.status === "eliminated");
+
+  const statusOf = new Map(statuses.map((t) => [t.teamId, t]));
+
+  const keyGames: PlayoffKeyGame[] = [];
+  for (const g of remainingList) {
+    const a = statusOf.get(g.homeId);
+    const b = statusOf.get(g.awayId);
+    if (!a || !b) continue;
+    const interesting =
+      a.status === "bubble" ||
+      b.status === "bubble" ||
+      (a.status === "clinched" && b.status === "bubble") ||
+      (b.status === "clinched" && a.status === "bubble");
+    if (!interesting) continue;
+    let note = "On the schedule.";
+    if (a.status === "bubble" && b.status === "bubble") {
+      note = "Bubble vs bubble — direct cut-line swing.";
+    } else if (a.status === "bubble" || b.status === "bubble") {
+      note = "Bubble team still playing; result shifts games back.";
+    }
+    keyGames.push({
+      week: g.week,
+      ownerA: a.ownerName,
+      ownerB: b.ownerName,
+      teamA: a.teamName,
+      teamB: b.teamName,
+      statusA: a.status,
+      statusB: b.status,
+      note,
+    });
+  }
+
+  const remainingByOwner: PlayoffRace["remainingByOwner"] = {};
+  for (const g of remainingList) {
+    const homeOwner = ownerOf.get(g.homeId) || "";
+    const awayOwner = ownerOf.get(g.awayId) || "";
+    if (!remainingByOwner[homeOwner]) remainingByOwner[homeOwner] = [];
+    if (!remainingByOwner[awayOwner]) remainingByOwner[awayOwner] = [];
+    remainingByOwner[homeOwner].push({
+      owner: awayOwner,
+      team: teamOf.get(g.awayId) || "",
+      week: g.week,
+    });
+    remainingByOwner[awayOwner].push({
+      owner: homeOwner,
+      team: teamOf.get(g.homeId) || "",
+      week: g.week,
+    });
+  }
+
+  const note =
+    remainingList.length === 0
+      ? "No unscored future games in the archive — remaining weeks estimated from regular-season length. Full-schedule pull improves accuracy."
+      : "Remaining games taken from unscored matchups in the archive. Magic numbers are wins-only (no H2H/PF tiebreakers yet).";
+
+  return {
+    sport,
+    year,
+    playoffSpots,
+    regSeasonWeeks,
+    teams: statuses,
+    clinched,
+    bubble,
+    eliminated,
+    keyGames,
+    remainingByOwner,
+    note,
+  };
+}

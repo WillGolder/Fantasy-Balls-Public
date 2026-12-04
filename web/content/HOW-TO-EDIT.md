@@ -63,3 +63,20 @@ git add web
 git commit -m "Update site"
 git push
 ```
+
+
+## votes.json
+
+League votes page (`/votes`).
+
+- `current` — open motion, or `null` if none
+- `history` — past votes with `result`, optional `tally` / `notes`
+
+After editing:
+
+```bat
+git add web/content/votes.json
+git commit -m "Update votes"
+git pull --rebase origin main
+git push
+```

@@ -32,6 +32,7 @@ const groups = [
     label: "League",
     items: [
       { href: "/rules", label: "Constitution" },
+      { href: "/votes", label: "Votes" },
       { href: "/quotes", label: "Quotes Hall of Fame" },
     ],
   },
