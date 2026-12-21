@@ -2,7 +2,7 @@
   "sport": "football",
   "league_id": 225969362,
   "year": 2026,
-  "pulled_at": "2026-12-16T04:54:02.168192Z",
+  "pulled_at": "2026-12-21T20:00:03.879930Z",
   "settings": {
     "name": "Fantasy Balls",
     "scoring_type": "H2H_POINTS",
@@ -248,8 +248,8 @@
     },
     {
       "team_id": 10,
-      "team_name": "Saratoga Settlers",
-      "team_abbrev": "SS",
+      "team_name": "Rebuilding",
+      "team_abbrev": "Poop",
       "owners": [
         {
           "displayName": "espn22601744",
@@ -268,7 +268,7 @@
       "playoff_pct": 0.0,
       "streak_type": "LOSS",
       "streak_length": 1,
-      "logo_url": "https://g.espncdn.com/lm-static/logo-packs/ffl/ShieldsOfGlory-LDopa/ShieldsOfGlory-06.svg",
+      "logo_url": "https://g.espncdn.com/lm-static/logo-packs/core/Incredibles/incredibles_6.svg",
       "division_id": 0,
       "division_name": "Illiterate Retards"
     }
@@ -307,7 +307,7 @@
       "home_team_name": "Barkleys Thunder Thighs",
       "home_score": 152.18,
       "away_team_id": 10,
-      "away_team_name": "Saratoga Settlers",
+      "away_team_name": "Rebuilding",
       "away_score": 163.76,
       "winner": null,
       "is_playoff": false,
@@ -346,7 +346,7 @@
       "home_team_name": "Women",
       "home_score": 144.02,
       "away_team_id": 10,
-      "away_team_name": "Saratoga Settlers",
+      "away_team_name": "Rebuilding",
       "away_score": 133.24,
       "winner": null,
       "is_playoff": false,
@@ -434,7 +434,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 10,
-      "home_team_name": "Saratoga Settlers",
+      "home_team_name": "Rebuilding",
       "home_score": 128.76,
       "away_team_id": 4,
       "away_team_name": "Unabomber",
@@ -476,7 +476,7 @@
       "home_team_name": "Women",
       "home_score": 173.38,
       "away_team_id": 10,
-      "away_team_name": "Saratoga Settlers",
+      "away_team_name": "Rebuilding",
       "away_score": 113.38,
       "winner": null,
       "is_playoff": false,
@@ -567,7 +567,7 @@
       "home_team_name": "Egbukakke",
       "home_score": 125.24,
       "away_team_id": 10,
-      "away_team_name": "Saratoga Settlers",
+      "away_team_name": "Rebuilding",
       "away_score": 121.42,
       "winner": null,
       "is_playoff": false,
@@ -629,7 +629,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 10,
-      "home_team_name": "Saratoga Settlers",
+      "home_team_name": "Rebuilding",
       "home_score": 96.8,
       "away_team_id": 4,
       "away_team_name": "Unabomber",
@@ -723,7 +723,7 @@
       "home_team_name": "Brown Flowers in my Fannin",
       "home_score": 147.62,
       "away_team_id": 10,
-      "away_team_name": "Saratoga Settlers",
+      "away_team_name": "Rebuilding",
       "away_score": 116.68,
       "winner": null,
       "is_playoff": false,
@@ -759,7 +759,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 10,
-      "home_team_name": "Saratoga Settlers",
+      "home_team_name": "Rebuilding",
       "home_score": 84.56,
       "away_team_id": 5,
       "away_team_name": "Canned Heat",
@@ -853,7 +853,7 @@
       "home_team_name": "9-4",
       "home_score": 138.86,
       "away_team_id": 10,
-      "away_team_name": "Saratoga Settlers",
+      "away_team_name": "Rebuilding",
       "away_score": 116.02,
       "winner": null,
       "is_playoff": false,
@@ -863,7 +863,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 10,
-      "home_team_name": "Saratoga Settlers",
+      "home_team_name": "Rebuilding",
       "home_score": 134.82,
       "away_team_id": 2,
       "away_team_name": "Nabers Touched My Penix",
@@ -941,7 +941,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 10,
-      "home_team_name": "Saratoga Settlers",
+      "home_team_name": "Rebuilding",
       "home_score": 167.38,
       "away_team_id": 2,
       "away_team_name": "Nabers Touched My Penix",
@@ -1009,7 +1009,7 @@
       "home_team_name": "Egbukakke",
       "home_score": 140.58,
       "away_team_id": 10,
-      "away_team_name": "Saratoga Settlers",
+      "away_team_name": "Rebuilding",
       "away_score": 169.8,
       "winner": null,
       "is_playoff": false,
@@ -1110,7 +1110,7 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 10,
-      "home_team_name": "Saratoga Settlers",
+      "home_team_name": "Rebuilding",
       "home_score": 151.82,
       "away_team_id": 9,
       "away_team_name": "Brown Flowers in my Fannin",
@@ -1178,7 +1178,7 @@
       "home_team_name": "and Butthead",
       "home_score": 178.34,
       "away_team_id": 10,
-      "away_team_name": "Saratoga Settlers",
+      "away_team_name": "Rebuilding",
       "away_score": 123.4,
       "winner": null,
       "is_playoff": false,
@@ -1189,10 +1189,10 @@
       "scoring_period": null,
       "home_team_id": 4,
       "home_team_name": "Unabomber",
-      "home_score": 0.0,
+      "home_score": 117.92,
       "away_team_id": 3,
       "away_team_name": "9-4",
-      "away_score": 0.0,
+      "away_score": 113.38,
       "winner": null,
       "is_playoff": true,
       "is_consolation": false
@@ -1202,10 +1202,10 @@
       "scoring_period": null,
       "home_team_id": 5,
       "home_team_name": "Canned Heat",
-      "home_score": 0.0,
+      "home_score": 188.94,
       "away_team_id": 9,
       "away_team_name": "Brown Flowers in my Fannin",
-      "away_score": 0.0,
+      "away_score": 117.98,
       "winner": null,
       "is_playoff": true,
       "is_consolation": false
@@ -1215,10 +1215,10 @@
       "scoring_period": null,
       "home_team_id": 2,
       "home_team_name": "Nabers Touched My Penix",
-      "home_score": 0.0,
+      "home_score": 151.7,
       "away_team_id": 7,
       "away_team_name": "and Butthead",
-      "away_score": 0.0,
+      "away_score": 127.4,
       "winner": null,
       "is_playoff": true,
       "is_consolation": false
@@ -1227,11 +1227,11 @@
       "matchup_period": null,
       "scoring_period": null,
       "home_team_id": 10,
-      "home_team_name": "Saratoga Settlers",
-      "home_score": 0.0,
+      "home_team_name": "Rebuilding",
+      "home_score": 117.02,
       "away_team_id": 8,
       "away_team_name": "Egbukakke",
-      "away_score": 0.0,
+      "away_score": 75.62,
       "winner": null,
       "is_playoff": true,
       "is_consolation": false
@@ -1317,7 +1317,7 @@
       "player_name": "Justin Jefferson",
       "player_id": 4262921,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 1,
@@ -1344,7 +1344,7 @@
       "player_name": "Jeremiyah Love",
       "player_id": 4870808,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 2,
@@ -1497,7 +1497,7 @@
       "player_name": "Jaylen Waddle",
       "player_id": 4372016,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 3,
@@ -1524,7 +1524,7 @@
       "player_name": "D'Andre Swift",
       "player_id": 4259545,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 4,
@@ -1677,7 +1677,7 @@
       "player_name": "Dak Prescott",
       "player_id": 2577417,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 5,
@@ -1704,7 +1704,7 @@
       "player_name": "Parker Washington",
       "player_id": 4432620,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 6,
@@ -1857,7 +1857,7 @@
       "player_name": "Rashee Rice",
       "player_id": 4428331,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 7,
@@ -1884,7 +1884,7 @@
       "player_name": "Brenton Strange",
       "player_id": 4430539,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 8,
@@ -2037,7 +2037,7 @@
       "player_name": "Khalil Shakir",
       "player_id": 4373678,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 9,
@@ -2064,7 +2064,7 @@
       "player_name": "J.K. Dobbins",
       "player_id": 4241985,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 10,
@@ -2217,7 +2217,7 @@
       "player_name": "Chris Godwin Jr.",
       "player_id": 3116165,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 11,
@@ -2244,7 +2244,7 @@
       "player_name": "Javonte Williams",
       "player_id": 4361579,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 12,
@@ -2397,7 +2397,7 @@
       "player_name": "Bo Nix",
       "player_id": 4426338,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 13,
@@ -2424,7 +2424,7 @@
       "player_name": "Brock Purdy",
       "player_id": 4361741,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 14,
@@ -2577,7 +2577,7 @@
       "player_name": "Blake Gillikin",
       "player_id": 4045180,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 15,
@@ -2604,7 +2604,7 @@
       "player_name": "Seahawks D/ST",
       "player_id": -16026,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 16,
@@ -2757,7 +2757,7 @@
       "player_name": "Tyler Loop",
       "player_id": 4697745,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 17,
@@ -2784,7 +2784,7 @@
       "player_name": "Daniel Jones",
       "player_id": 3917792,
       "team_id": 10,
-      "team_name": "Saratoga Settlers"
+      "team_name": "Rebuilding"
     },
     {
       "round": 18,
